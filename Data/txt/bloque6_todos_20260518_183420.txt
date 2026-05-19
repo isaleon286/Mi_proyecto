@@ -1,0 +1,34 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 6
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Imprimir números del 1 al 10 (while)
+Resultado:
+Número: 1
+Número: 2
+Número: 3
+Número: 4
+Número: 5
+Número: 6
+Número: 7
+Número: 8
+Número: 9
+Número: 10
+
+=== Ejercicio 2 ===
+Título: Recorrer frutas con enumerate()
+Resultado:
+1. manzana
+2. pera
+3. uva
+4. naranja
+5. sandía
+
+=== Ejercicio 3 ===
+Título: Cuadrados de pares del 1 al 10
+Resultado:
+Lista de cuadrados de pares: [4, 16, 36, 64, 100]
+--- HASH INTEGRIDAD ---
+644262affae2920b38e36dea6ea5758f2fbd635d4b514db9f9d61483c146c945

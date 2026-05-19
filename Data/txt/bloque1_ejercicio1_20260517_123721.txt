@@ -1,0 +1,12 @@
+Bloque: bloque1
+Ejercicio: 1
+Título: Crear productos
+Descripción: Instancia dos objetos Producto y muestra sus atributos en pantalla.
+Metodología: Se crea una clase Producto con validación de precio negativo. Luego se instancian dos productos y se muestran en formato de tabla.
+Resultado:
++--------+--------+---------+
+| Código | Nombre | Precio  |
++--------+--------+---------+
+| P001   | Laptop | $900.00 |
+| P002   | Mouse  | $25.00  |
++--------+--------+---------+

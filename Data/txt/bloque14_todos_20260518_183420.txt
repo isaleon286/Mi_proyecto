@@ -1,0 +1,23 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 14
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Desempaquetar tupla en variables
+Resultado:
+Primera: 10, Mitad: [20, 30], Última: 40
+
+=== Ejercicio 2 ===
+Título: Usar *lista para pasar argumentos
+Resultado:
+Multiplicación de [2, 3, 4] = 24
+
+=== Ejercicio 3 ===
+Título: Combinar diccionarios con **
+Resultado:
+Diccionario combinado: {'a': 1, 'b': 2, 'c': 3, 'd': 4}
+Dict1 original: {'a': 1, 'b': 2}
+Dict2 original: {'c': 3, 'd': 4}
+--- HASH INTEGRIDAD ---
+c16e695276b186792cab2f8bbef48bebd55bee3c5959b03953f160264711a0a5

@@ -1,0 +1,8 @@
+=== INICIO ===
+Timestamp: 20260518_180629
+Bloque: 1
+Ejercicio: todos
+
+Prueba de contenido
+--- HASH INTEGRIDAD ---
+1817650eb7a6bd45d15b0aa74e157b03f93c3e088cbc20a32902cb45c2a0e424

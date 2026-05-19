@@ -1,0 +1,11 @@
+Bloque: bloque1
+Ejercicio: 4
+Título: Crear estudiante desde diccionario
+Descripción: Construye un estudiante usando un diccionario de datos.
+Metodología: Se utiliza un método de clase desde_diccionario para crear un Estudiante a partir de claves 'nombre' y 'notas'.
+Resultado:
++--------+--------+
+| Nombre | Notas  |
++--------+--------+
+| Carlos | [7, 8] |
++--------+--------+

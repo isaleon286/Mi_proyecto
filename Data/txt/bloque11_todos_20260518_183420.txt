@@ -1,0 +1,27 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 11
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Calcular unión, intersección y diferencia de dos conjuntos
+Resultado:
+Conjunto A: {1, 2, 3, 4}
+Conjunto B: {3, 4, 5, 6}
+Unión (A | B): {1, 2, 3, 4, 5, 6}
+Intersección (A & B): {3, 4}
+Diferencia (A - B): {1, 2}
+
+=== Ejercicio 2 ===
+Título: Eliminar duplicados de una lista usando set
+Resultado:
+Lista original: [1, 2, 2, 3, 3, 3, 4]
+Lista sin duplicados: [1, 2, 3, 4]
+
+=== Ejercicio 3 ===
+Título: Calcular diferencia simétrica (A|B) - (A&B)
+Resultado:
+Resultado de (A|B) - (A&B): {1, 2, 5, 6}
+Explicación: es la diferencia simétrica, elementos que no comparten ambos conjuntos.
+--- HASH INTEGRIDAD ---
+219ae57670106fbc02e086188c606c0add68efd8e918cb0666877d9ce8dd26a6

@@ -1,0 +1,36 @@
+{
+  "bloque1": {
+    "titulo": "BLOQUE 1: CONSTRUCTOR __init__",
+    "descripcion": "Selecciona un ejercicio para ver la metodología y el resultado. Los resultados se guardan en archivos .txt.",
+    "ejercicios": [
+      {
+        "id": 1,
+        "titulo": "Crear productos",
+        "descripcion": "Instancia dos objetos Producto y muestra sus atributos en pantalla.",
+        "metodologia": "Se crea una clase Producto con validación de precio negativo. Luego se instancian dos productos y se muestran en formato de tabla.",
+        "funcion": "ejercicio_producto"
+      },
+      {
+        "id": 2,
+        "titulo": "Validar precio negativo",
+        "descripcion": "Demuestra la validación de precio negativo en el constructor de Producto.",
+        "metodologia": "Se intenta crear un producto con precio negativo y se captura una excepción ValueError para mostrar el manejo de errores.",
+        "funcion": "ejercicio_validacion_precio"
+      },
+      {
+        "id": 3,
+        "titulo": "Crear estudiante con notas opcionales",
+        "descripcion": "Crea un estudiante sin notas y otro con lista de notas, mostrando los valores resultantes.",
+        "metodologia": "La clase Estudiante implementa un constructor que inicializa la lista de notas sólo cuando el usuario la provee. Si no, crea una lista vacía.",
+        "funcion": "ejercicio_estudiante"
+      },
+      {
+        "id": 4,
+        "titulo": "Crear estudiante desde diccionario",
+        "descripcion": "Construye un estudiante usando un diccionario de datos.",
+        "metodologia": "Se utiliza un método de clase desde_diccionario para crear un Estudiante a partir de claves 'nombre' y 'notas'.",
+        "funcion": "ejercicio_estudiante_dict"
+      }
+    ]
+  }
+}

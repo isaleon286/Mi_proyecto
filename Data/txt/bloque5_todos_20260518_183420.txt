@@ -1,0 +1,21 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 5
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Verificar número par/impar
+Resultado:
+El número ingresado es PAR
+
+=== Ejercicio 2 ===
+Título: Asignar calificación
+Resultado:
+Calificación obtenida: B
+
+=== Ejercicio 3 ===
+Título: Login de usuario
+Resultado:
+Bienvenido al sistema
+--- HASH INTEGRIDAD ---
+cbe19c493f71d87342420bf20a2de062eaea81aff722adf80d684fb8d88b729c

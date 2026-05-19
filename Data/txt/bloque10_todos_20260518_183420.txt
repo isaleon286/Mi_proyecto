@@ -1,0 +1,26 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 10
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Crear diccionario y acceder con [] y get()
+Resultado:
+Acceso con []: Ana 25 Guayaquil
+Acceso con get(): Ana 25 Guayaquil
+
+=== Ejercicio 2 ===
+Título: Iterar sobre items del diccionario
+Resultado:
+Iterando sobre items del diccionario:
+nombre: Luis
+edad: 30
+ciudad: Quito
+
+=== Ejercicio 3 ===
+Título: Demostrar referencia vs copia en diccionarios
+Resultado:
+Datos después de modificar copia: {'a': 1, 'b': 2}
+Explicación: ambas variables apuntan al mismo objeto en memoria. Para evitarlo usar datos.copy().
+--- HASH INTEGRIDAD ---
+9ae42a2e81670ceabe076756a6561e8a5e3d95c38c45178965447a2cdf9703a4

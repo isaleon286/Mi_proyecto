@@ -1,0 +1,12 @@
+Bloque: bloque1
+Ejercicio: 3
+Título: Crear estudiante con notas opcionales
+Descripción: Crea un estudiante sin notas y otro con lista de notas, mostrando los valores resultantes.
+Metodología: La clase Estudiante implementa un constructor que inicializa la lista de notas sólo cuando el usuario la provee. Si no, crea una lista vacía.
+Resultado:
++--------+------------+
+| Nombre | Notas      |
++--------+------------+
+| Ana    | []         |
+| Luis   | [8, 9, 10] |
++--------+------------+

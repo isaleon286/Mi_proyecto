@@ -1,0 +1,24 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 9
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Tupla inmutable
+Resultado:
+Tupla original: (10, 20, 30, 40)
+No se puede modificar la tupla: 'tuple' object does not support item assignment
+
+=== Ejercicio 2 ===
+Título: Unpacking de tupla
+Resultado:
+a = 100, b = 200, resto = [300, 400]
+
+=== Ejercicio 3 ===
+Título: Recorrer coordenadas
+Resultado:
+Coordenada -> x: 1, y: 2
+Coordenada -> x: 3, y: 4
+Coordenada -> x: 5, y: 6
+--- HASH INTEGRIDAD ---
+b1b0989d8849c4dfd1a4417d4231c91f4e5094fb6438f6bd5b7f46d09b3b87b9

@@ -1,0 +1,8 @@
+Bloque: bloque1
+Ejercicio: 2
+Título: Validar precio negativo
+Descripción: Demuestra la validación de precio negativo en el constructor de Producto.
+Metodología: Se intenta crear un producto con precio negativo y se captura una excepción ValueError para mostrar el manejo de errores.
+Resultado:
+Error al crear producto: El precio no puede ser negativo
+No se permite un precio menor que cero.

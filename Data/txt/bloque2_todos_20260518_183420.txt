@@ -1,0 +1,27 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 2
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Declarar variables de distintos tipos
+Resultado:
+Entero: 19, Flotante: 3.14, Cadena: Hola Python, Booleano: True, Nulo: None
+Lista: [1, 2, 3, 'python'], Tupla: (10, 'texto', 3.5), Diccionario: {'nombre': 'Ana', 'edad': 25}, Conjunto: {1, 2, 3, 4}
+
+=== Ejercicio 2 ===
+Título: Trabajar con índices y slicing en listas
+Resultado:
+Lista completa: [10, 20, 30, 40, 50]
+Primer elemento: 10
+Último elemento: 50
+Elementos del índice 1 al 3: [20, 30, 40]
+
+=== Ejercicio 3 ===
+Título: Clase con str, list y dict
+Resultado:
+Primer carácter del texto: P
+Último elemento de la lista: C++
+Valor de la clave 'lenguaje': Python
+--- HASH INTEGRIDAD ---
+4657abba81673f93be49e20a1360825fd84977fc274f9401a9f93f238bff1765

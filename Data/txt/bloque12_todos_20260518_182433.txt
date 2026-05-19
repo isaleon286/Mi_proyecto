@@ -1,0 +1,21 @@
+=== INICIO ===
+Timestamp: 20260518_182433
+Bloque: 12
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Capturar ValueError al convertir input a int
+Resultado:
+Número ingresado correctamente: 10
+
+=== Ejercicio 2 ===
+Título: Capturar IndexError al acceder índice inválido
+Resultado:
+Error: índice fuera de rango -> list index out of range
+
+=== Ejercicio 3 ===
+Título: Manejar ValueError y ZeroDivisionError
+Resultado:
+Resultado de la división: 5.0
+--- HASH INTEGRIDAD ---
+70886956f266114b2f232e6c95db21c83667a4189b101935dd606264d8f4e175

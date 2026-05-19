@@ -1,0 +1,23 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 16
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Escribir 'Python' en un archivo y leerlo
+Resultado:
+Contenido del archivo: Python
+
+=== Ejercicio 2 ===
+Título: Guardar y cargar diccionario en JSON
+Resultado:
+Datos cargados desde JSON: {'x': 10, 'y': 20}
+
+=== Ejercicio 3 ===
+Título: Guardar lista de usuarios en JSON y recorrerla
+Resultado:
+Usuarios cargados desde JSON:
+Nombre: Ana, Edad: 20
+Nombre: Luis, Edad: 30
+--- HASH INTEGRIDAD ---
+f0fac6ece372449b916f0ef3f7a2088e929fa2e7e4c7a66d885107ce0442981d

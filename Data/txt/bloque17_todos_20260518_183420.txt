@@ -1,0 +1,37 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 17
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: PromedioMixin en Estudiante
+Resultado:
+El promedio de Daniel es 9.00
+
+=== Ejercicio 2 ===
+Título: ValidacionMixin en Usuario
+Resultado:
+Usuario Ana registrado correctamente.
+Correo inválido
+
+=== Ejercicio 3 ===
+Título: ExportarMixin en Reporte
+Resultado:
+JSON:
+ [
+  {
+    "producto": "Laptop",
+    "precio": 900
+  },
+  {
+    "producto": "Mouse",
+    "precio": 25
+  }
+]
+
+CSV:
+ producto,precio
+Laptop,900
+Mouse,25
+--- HASH INTEGRIDAD ---
+62e223259d631a74c82c61ac714035e3721264b18a5241a0b07627f1b1f2ea37

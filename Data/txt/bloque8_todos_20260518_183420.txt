@@ -1,0 +1,26 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 8
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Crear lista y ordenarla
+Resultado:
+Lista inicial: [5, 2, 9]
+Lista ordenada: [2, 5, 9]
+
+=== Ejercicio 2 ===
+Título: Operaciones básicas en lista
+Resultado:
+Lista: [5, 3, 8, 1, 9, 3]
+Suma total: 29
+Valor máximo: 9
+Valor mínimo: 1
+
+=== Ejercicio 3 ===
+Título: Referencia vs copia en listas
+Resultado:
+Lista original tras modificar copia_ref: [1, 2, 3, 4]
+Explicación: ambas variables apuntan al mismo objeto en memoria.
+--- HASH INTEGRIDAD ---
+ee9531494d1ba653e095319218eadbc3c6f2f53c2337641aab70a23a6727f5e6

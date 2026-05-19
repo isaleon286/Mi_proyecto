@@ -1,0 +1,21 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 7
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Calcular el doble de un número
+Resultado:
+El doble de 5 es 10
+
+=== Ejercicio 2 ===
+Título: Sumar elementos de una lista (*args)
+Resultado:
+La suma de [1, 2, 3] es 6
+
+=== Ejercicio 3 ===
+Título: Factorial recursivo
+Resultado:
+El factorial de 4 es 24
+--- HASH INTEGRIDAD ---
+f4364f5f842e22f578d5274baecf2202751dcdd4e1578b1fffc9e91959483ee3

@@ -1,0 +1,30 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 3
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Operadores aritméticos con a=20, b=4
+Resultado:
+Suma: 24
+Resta: 16
+Multiplicación: 80
+División decimal: 5.0
+División entera: 5
+Módulo: 0
+Potencia: 160000
+
+=== Ejercicio 2 ===
+Título: Comparación de listas con == y is
+Resultado:
+lista1 == lista2 -> True
+lista1 is lista2 -> False
+lista1 is lista3 -> True
+
+=== Ejercicio 3 ===
+Título: Precedencia de operadores en expresión
+Resultado:
+Resultado de la expresión: 3
+Explicación del orden: potencia -> módulo -> división entera -> suma
+--- HASH INTEGRIDAD ---
+0071a130ecb4f42f628361bf4660c760a24d41003ee09b39b5d4dc86f1a02656

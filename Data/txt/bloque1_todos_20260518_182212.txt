@@ -1,0 +1,49 @@
+=== INICIO ===
+Timestamp: 20260518_182212
+Bloque: 1
+Ejercicio: todos
+
+=== EJERCICIO 1 ===
+Título: Crear productos
+Descripción: Instancia dos objetos Producto y muestra sus atributos en pantalla.
+Metodología: Se crea una clase Producto con validación de precio negativo. Luego se instancian dos productos y se muestran en formato de tabla.
+Resultado:
++--------+--------+---------+
+| Código | Nombre | Precio  |
++--------+--------+---------+
+| P001   | Laptop | $900.00 |
+| P002   | Mouse  | $25.00  |
++--------+--------+---------+
+
+=== EJERCICIO 2 ===
+Título: Validar precio negativo
+Descripción: Demuestra la validación de precio negativo en el constructor de Producto.
+Metodología: Se intenta crear un producto con precio negativo y se captura una excepción ValueError para mostrar el manejo de errores.
+Resultado:
+Error al crear producto: El precio no puede ser negativo
+No se permite un precio menor que cero.
+
+=== EJERCICIO 3 ===
+Título: Crear estudiante con notas opcionales
+Descripción: Crea un estudiante sin notas y otro con lista de notas, mostrando los valores resultantes.
+Metodología: La clase Estudiante implementa un constructor que inicializa la lista de notas sólo cuando el usuario la provee. Si no, crea una lista vacía.
+Resultado:
++--------+------------+
+| Nombre | Notas      |
++--------+------------+
+| Ana    | []         |
+| Luis   | [8, 9, 10] |
++--------+------------+
+
+=== EJERCICIO 4 ===
+Título: Crear estudiante desde diccionario
+Descripción: Construye un estudiante usando un diccionario de datos.
+Metodología: Se utiliza un método de clase desde_diccionario para crear un Estudiante a partir de claves 'nombre' y 'notas'.
+Resultado:
++--------+--------+
+| Nombre | Notas  |
++--------+--------+
+| Carlos | [7, 8] |
++--------+--------+
+--- HASH INTEGRIDAD ---
+ac765143898c8abfc72553db28b2a9f99934b6a74edcad1419bc8d6e2fd80808

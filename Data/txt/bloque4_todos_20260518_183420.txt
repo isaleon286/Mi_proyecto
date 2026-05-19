@@ -1,0 +1,23 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 4
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Solicitar nombre y edad
+Resultado:
+👤 Hola Ana, tienes 25 años.
+
+=== Ejercicio 2 ===
+Título: Calcular suma y promedio
+Resultado:
+Números: 4, 10
+Suma = 14, Promedio = 7.0
+
+=== Ejercicio 3 ===
+Título: Concatenar input sin conversión
+Resultado:
+Concatenación: 75
+Explicación: el input es string, por eso se une como texto.
+--- HASH INTEGRIDAD ---
+58d7e36ea24123d480ebe77e15d87f42361cbaba791d6959fc10e7e75cdc74af

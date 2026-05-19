@@ -1,0 +1,24 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 15
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Incrementar en 1 cada elemento con map()
+Resultado:
+Lista original: [2, 4, 6]
+Resultado con map (+1): [3, 5, 7]
+
+=== Ejercicio 2 ===
+Título: Filtrar mayores a 3 con filter()
+Resultado:
+Lista original: [1, 2, 3, 4, 5]
+Resultado con filter (>3): [4, 5]
+
+=== Ejercicio 3 ===
+Título: Multiplicar todos los elementos con reduce()
+Resultado:
+Lista original: [1, 2, 3, 4]
+Resultado con reduce (multiplicación): 24
+--- HASH INTEGRIDAD ---
+3560838c0da908eabf82d39633b1e1ed0da0d6e5903ea7dba0543d3cc0eb86fb

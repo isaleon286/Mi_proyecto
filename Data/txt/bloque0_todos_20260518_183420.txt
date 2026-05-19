@@ -1,0 +1,31 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 0
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Ejercicio 1 - Clases biblioteca
+Resultado:
+--- Ejercicio 1: Clases para biblioteca ---
+- Libro
+- Usuario
+- Prestamo
+- Autor
+- Categoria
+
+=== Ejercicio 2 ===
+Título: Ejercicio 2 - Instancias de Persona
+Resultado:
+--- Ejercicio 2: Instancias de Persona ---
+Ana (25 años)
+Luis (30 años)
+Mía (22 años)
+
+=== Ejercicio 3 ===
+Título: Ejercicio 3 - Explicación
+Resultado:
+--- Ejercicio 3: Diferencia entre clase y objeto ---
+Clase: Plantilla o molde (ej: Persona)
+Objeto: Instancia concreta de una clase (ej: Persona('Ana',25))
+--- HASH INTEGRIDAD ---
+d6e6e894d4acc0f47411c854b9bde3e8ef5b57661edf65f1321b7ade120818c0

@@ -1,0 +1,23 @@
+=== INICIO ===
+Timestamp: 20260518_183420
+Bloque: 13
+Ejercicio: todos
+
+=== Ejercicio 1 ===
+Título: Decorador que imprime 'Iniciando...' antes de ejecutar
+Resultado:
+Iniciando ...
+Hola, mundo!
+
+=== Ejercicio 2 ===
+Título: Decorador que valida número positivo antes de calcular cuadrado
+Resultado:
+El cuadrado de 5 es 25
+
+=== Ejercicio 3 ===
+Título: Decorador log que imprime antes de ejecutar suma
+Resultado:
+Llamando función ...
+Resultado: 5
+--- HASH INTEGRIDAD ---
+b34a0fa902d3e1329ca4f27ab15779be4d0889ae20dcaa8ed831f524f3228d96
